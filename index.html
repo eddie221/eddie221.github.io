@@ -472,8 +472,15 @@
         </main><!-- End #main -->
         <section id="map" class="map">
             <div style = "text-align: center;">
-                <a href="https://mapmyvisitors.com/web/1c3ep"  title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=AYtECCuL-Oqqh7PKanGnr_5sdWgPKom5EHS_up921Nw&cl=ffffff" /></a>
+                <a href="https://mapmyvisitors.com/web/1c3ep"  title="Visit tracker"><img id="visitor-map" data-src="https://mapmyvisitors.com/map.png?d=AYtECCuL-Oqqh7PKanGnr_5sdWgPKom5EHS_up921Nw&cl=ffffff" /></a>
             </div>
+            <script>
+                // Only load the visitor tracker on production, so local testing is not counted.
+                if (location.hostname === "eddie221.github.io") {
+                    var m = document.getElementById("visitor-map");
+                    m.src = m.dataset.src;
+                }
+            </script>
         </section>
         
 

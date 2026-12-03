@@ -109,7 +109,7 @@
                     <div class="section-title">
                         <h2>Publication</h2>
                     </div>
-        
+
                     <div class="row">
 
                         <h3 class="resume-title">Journal</h3>
@@ -133,6 +133,24 @@
 
                         <!-- <div class="col-lg-6"> -->
                         <h3 class="resume-title">Conference</h3>
+
+                        <div class="resume-item">
+                            <h4>Beyond the Dot Product: Explaining CLIP’s Vision-Language Alignment via Dual Modalities Decomposition</h4>
+                            <p><b>Bor-Shiun Wang</b>, Chien-Yi Wang*, Wei-Chen Chiu* (*=equal advising)</p>
+                            <h5>Association for the Advancement of Artificial Intelligence (AAAI), 2027</h5>
+                            <!-- <a href="https://ieeexplore.ieee.org/document/9897463"><i class='bx bx-file', font-size="100 px"></i></a> -->
+                            <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#CLIP-DMD_abstract" aria-expanded="false" aria-controls="MCPNet_abstract">
+                                Abstract
+                            </button>
+                            <!-- <a href=""><i class='bx bx-file', font-size="100 px"></i></a> -->
+                            <!-- <a href=""><i class='bx bxl-github'></i></a> -->
+                            <!-- <a href=""><i class='bx bx-home'></i></a> -->
+                            <div class="collapse" id="CLIP-DMD_abstract">
+                                <div class="card card-body" style="text-align:justify">
+                                    The CLIP model has demonstrated strong capabilities in capturing image-text relationships through its learned high-dimensional representations. However, CLIP measures this relationship primarily using cosine similarity, reducing the alignment between two dense representations to a single scalar score without revealing the semantic factors that contribute to their similarity. While recent studies have explored sparse decomposition to uncover interpretable concepts within CLIP representations, these methods typically decompose each modality independently. As a result, the extracted concepts are not explicitly aligned across modalities, making it difficult to directly characterize image-text similarity at the concept level. In this paper, we introduce CLIP-DMD, a Dual Modalities Decomposition framework that computes image-text similarity in a shared concept space, enabling each similarity score to be directly attributed to its underlying semantic concepts. CLIP-DMD employs a Sparse Autoencoder (SAE) to decompose CLIP image and text representations into sparse responses over a shared concept space. Similarity is then computed from these aligned concept responses, allowing the resulting score to be decomposed into concept-level contributions rather than remaining an opaque scalar. To learn a concept space that supports both reliable similarity measurement and meaningful explanations, we introduce two objectives: a Dominant Concept (DC) Loss, which encourages the most influential concepts to capture the dominant factors contributing to cross-modal similarity, and a Corpus Cycle Consistency (CCC) Loss, which promotes distinctive and semantically recognizable concepts. We further introduce an evaluation protocol using Large Language Models (LLMs) to systematically assess explanation quality with human-aligned criteria. Extensive experiments demonstrate that CLIP-DMD preserves well zero-shot classification and competitive retrieval, and linear probing performance, while its concept-level similarity decompositions are more understandable, reasonable, and preferable than those produced by existing decomposition-based methods.
+                                </div>
+                            </div>
+                        </div>
 
                         <div class="resume-item">
                             <h4>MCPNet: An Interpretable Classifier via Multi-Level Concept Prototypes</h4>
@@ -202,7 +220,7 @@
 
                         <h3 class="resume-title">Under Review</h3>
                         <div class="resume-item">
-                            <h4>Uncovering the Why: Interpretable CLIP Similarity via Dual Modalities Decomposition</h4>
+                            <h4>REBASE: Knowledge-Guided Basis Editing in Large Language Models</h4>
                             <p><b>Bor-Shiun Wang</b>, Chien-Yi Wang*, Wei-Chen Chiu* (*=equal advising)</p>
                             <h5>2026</h5>
                             <!-- <a href="https://ieeexplore.ieee.org/document/9897463"><i class='bx bx-file', font-size="100 px"></i></a> -->
@@ -214,7 +232,7 @@
                             <!-- <a href=""><i class='bx bx-home'></i></a> -->
                             <div class="collapse" id="CLIP-DMD_abstract">
                                 <div class="card card-body" style="text-align:justify">
-                                    The CLIP model has demonstrated strong capabilities in capturing the relationship between images and text through its learned high-dimensional representations. However, these dense features primarily express similarity via cosine distance, offering limited insight into the underlying causes of that similarity. Recent efforts have explored sparse decomposition techniques to extract semantically meaningful components from CLIP features as a form of interpretation. Nevertheless, we argue that these methods treat each modality independently, resulting in inconsistent decompositions that fail to reflect the cross-modal similarity from the aspect of concepts. In this paper, we introduce an explanation method for CLIP similarity via Dual Modalities Decomposition, CLIP-DMD, which employs a Sparse Autoencoder (SAE) to learn sparse decompositions of both CLIP image and text features within a shared concept space. To enhance interpretability, we propose two novel objectives: a Rate Constraint (RC) Loss, which promotes the crucial concepts to dominate the overall similarity, and a Corpus Cycle Consistency (CCC) Loss, which ensures that the most responsive features are both distinctive and accurately recognized by the encoder. To assess interpretability, we also design an evaluation protocol leveraging Large Language Models (LLMs) to provide automated and human-aligned assessments. Experimental results show that CLIP-DMD not only achieves competitive zero-shot classification, retrieval, and linear probing performance, but also delivers more human-understandable, reasonable, and preferable explanations of CLIP similarity compared to prior methods.
+                                    Large Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of tasks. However, their acquired knowledge may become outdated or inaccurate, necessitating efficient knowledge updates. A prominent line of research, known as locate-and-edit methods, employs causal interventions to identify model components that are influential in producing specific factual predictions. Nevertheless, causal localization primarily identifies where interventions can effectively alter model outputs, rather than explicitly revealing how the corresponding knowledge is represented. This raises a fundamental question: Why should particular components be selected for knowledge editing? To address this question, we propose Basis Attribution Strength in Internal Space (BASIS), a framework that provides insights into how factual knowledge is represented across LLM layers. By constructing a unified basis space from the MLP weights across Transformer layers, BASIS characterizes knowledge-related representations within a shared space. Through gradient-based attribution, BASIS identifies a sparse set of layer–basis pairs that contribute to steering the model toward the target knowledge, providing interpretable directions for knowledge modification. Building upon this analysis, we introduce Representation Editing via Basis-Aware Selectivity (REBASE), which optimizes knowledge interventions exclusively within the selected layer–basis pairs. To account for interactions among basis components and the propagation of changes across Transformer layers, REBASE employs cooperative weight updates that allow additional basis directions to compensate for deviations from the optimized representations. By separating selective intervention optimization from flexible weight updates, REBASE enables knowledge-guided editing while accommodating interactions within the model's internal representations. Experimental results demonstrate that BASIS identifies knowledge-related directions with meaningful and verifiable interpretations. Furthermore, REBASE achieves competitive editing performance while providing basis-level insights into how knowledge modifications influence model predictions.
                                 </div>
                             </div>
                         </div>
@@ -338,19 +356,16 @@
                             <h5>2026</h5>
                             <p></p>
                         </div>
-                    </div>
 
-                    <h3 class="resume-title"></h3>
                         <div class="resume-item">
                             <h4>Subsidy for Domestic Graduate Students to Attend International Academic Conferences</h4>
                             <p><em>National Science and Technology Council (NSTC)</em></p>
                             <h5>2024</h5>
                             <p></p>
                         </div>
-                    </div>
                 </div>
             </div>
-            </section><!-- End Resume Section -->
+            </section><!-- End Awards Section -->
 
             <!-- ======= Project Section ======= -->
             <section id="projects" class="resume">
